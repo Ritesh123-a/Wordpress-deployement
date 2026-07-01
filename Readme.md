@@ -1,0 +1,3 @@
+# WordPress Website Deployment on AWS EC2 (AmazonLinux with LAMP Stack)
+## #Introduction
+This project demonstrates the deployment of a dynamic WordPress website on an AWS EC2 instance usingAmazon Linux OS. The setup uses the LAMP stack (Linux, Apache, MySQL, PHP) to host and run the WordPressapplication. The goal of this project is to understand real-world cloud deployment, server configuration, anddatabase integration.
